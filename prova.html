@@ -7,11 +7,12 @@
   <meta name="description" content="A sample table to try the Export Button extension: export it to Excel and check that amounts, dates and leading zeros stay right.">
   <link rel="icon" href="icona.png">
   <style>
-    :root { --carta:#F7F2EA; --scheda:#FFFFFF; --velo:#F1EBE2; --filetto:#EAE3D8; --inchiostro:#1E1B18; --grigio:#6B645C;
-            --verde:#136F63; --verde-tinta:#E2F0EC; }
+    @font-face { font-family: Geologica; font-weight: 100 900; font-display: swap; src: url("assets/fonts/geologica-latin-wght-normal.woff2") format("woff2"); }
+    :root { --carta:#F1F8F4; --scheda:#FFFFFF; --velo:#E3EFE8; --filetto:#CFE1D7; --inchiostro:#06281F; --grigio:#48665A;
+            --verde:#0C6B4E; --verde-tinta:#C4F5DA; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { min-height: 100vh; background: var(--carta); color: var(--inchiostro);
-           font-family: system-ui, "Segoe UI", -apple-system, sans-serif; font-size: 16px; line-height: 1.55; }
+           font-family: Geologica, system-ui, "Segoe UI", -apple-system, sans-serif; font-size: 16px; line-height: 1.55; }
     .pagina { max-width: 900px; margin: 0 auto; padding: 48px 24px 64px; }
     .marca { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; color: var(--grigio);
              margin-bottom: 36px; text-decoration: none; }
@@ -36,7 +37,7 @@
   <main class="pagina">
     <a class="marca" href="./"><img src="icona.png" alt=""><span id="marca">Export Button</span></a>
     <h1 id="titolo">A sample table to try it</h1>
-    <p class="sotto" id="sotto">Click the Export Button icon at the top right and choose Excel. Then open the file: amounts are numbers, dates are dates, and codes keep their leading zero.</p>
+    <p class="sotto" id="sotto">Click the Export Button icon at the top right and press “Download Excel”. Then open the file: amounts are numbers, dates are dates, and codes keep their leading zero.</p>
     <p class="aiuto" id="aiuto">Can't see the icon? Click the puzzle piece at the top right and pin it.</p>
 
     <section class="scheda">
@@ -51,7 +52,7 @@
     const DATI = {
       en: {
         marca: 'Export Button', titolo: 'A sample table to try it',
-        sotto: 'Click the Export Button icon at the top right and choose Excel. Then open the file: amounts are numbers, dates are dates, and codes keep their leading zero.',
+        sotto: 'Click the Export Button icon at the top right and press “Download Excel”. Then open the file: amounts are numbers, dates are dates, and codes keep their leading zero.',
         aiuto: "Can't see the icon? Click the puzzle piece at the top right and pin it.",
         tabella: 'Invoices — October', nota: 'Sample data, made up for this page.',
         colonne: ['Invoice', 'Customer', 'Date', 'Amount', 'ZIP code', 'Phone'],
@@ -66,7 +67,7 @@
       },
       pt: {
         marca: 'Botão Exportar', titolo: 'Uma tabela para experimentar',
-        sotto: 'Clique no ícone do Botão Exportar no canto superior direito e escolha Excel. Depois abra o arquivo: os valores são números, as datas são datas e os códigos mantêm o zero à esquerda.',
+        sotto: 'Clique no ícone do Botão Exportar no canto superior direito e em “Baixar Excel”. Depois abra o arquivo: os valores são números, as datas são datas e os códigos mantêm o zero à esquerda.',
         aiuto: 'Não vê o ícone? Clique na peça de quebra-cabeça no canto superior direito e fixe.',
         tabella: 'Notas fiscais — outubro', nota: 'Dados de exemplo, inventados para esta página.',
         colonne: ['Nota', 'Cliente', 'Data', 'Valor', 'CEP', 'Telefone'],
@@ -81,7 +82,7 @@
       },
       es: {
         marca: 'Botón Exportar', titolo: 'Una tabla para probarlo',
-        sotto: 'Haz clic en el icono de Botón Exportar arriba a la derecha y elige Excel. Luego abre el archivo: los importes son números, las fechas son fechas y los códigos conservan el cero inicial.',
+        sotto: 'Haz clic en el icono de Botón Exportar arriba a la derecha y pulsa «Descargar Excel». Luego abre el archivo: los importes son números, las fechas son fechas y los códigos conservan el cero inicial.',
         aiuto: '¿No ves el icono? Haz clic en la pieza de puzle arriba a la derecha y fíjalo.',
         tabella: 'Facturas — octubre', nota: 'Datos de ejemplo, inventados para esta página.',
         colonne: ['Factura', 'Cliente', 'Fecha', 'Importe', 'C. P.', 'Teléfono'],
@@ -96,7 +97,7 @@
       },
       it: {
         marca: 'Bottone Esporta', titolo: 'Una tabella per provarlo',
-        sotto: "Clicca l'icona di Bottone Esporta in alto a destra e scegli Excel. Poi apri il file: gli importi sono numeri, le date sono date e i codici tengono lo zero davanti.",
+        sotto: "Clicca l'icona di Bottone Esporta in alto a destra e premi «Scarica Excel». Poi apri il file: gli importi sono numeri, le date sono date e i codici tengono lo zero davanti.",
         aiuto: "Non vedi l'icona? Clicca il pezzo di puzzle in alto a destra e fissala con la puntina.",
         tabella: 'Fatture — ottobre', nota: 'Dati di esempio, inventati per questa pagina.',
         colonne: ['Fattura', 'Cliente', 'Data', 'Importo', 'CAP', 'Telefono'],
